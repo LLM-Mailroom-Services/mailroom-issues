@@ -6,6 +6,17 @@ refer to this repo's issues.
 
 ## [Unreleased]
 
+### Added: staged production-scoring overlay `v9.3.1-rc.13` (full-slice contract round and source audit)
+
+- `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.13/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder and labels commit `d9f0f83f` (local-mailroom-sandbox #479, after #478).
+  - **New labels:** a near-gold round on the contract target fields that rc.12 left open in the full production slice, on dev and calibration documents only. Each document was read by two independent passes, every dispute was settled by a source-reading review, and no `heldout` document was labelled. Before merge, a separate audit re-read every admitted label against the text, withdrew 33 that were not clean truth and corrected 48. Contract labels grow from 7,121 to 8,102, and corporate from 2,679 to 2,681.
+  - **Source audit:** before this cut, all 12,109 near-gold labels in the sandbox catalog were checked against their document text: the text hashes to the label's document hash, every quote sits at its stored offsets, and the label re-passes the admission gate. One label lacked the quote for a printed signer name; the quote was added and its value is unchanged.
+  - **Held-back cells released:** `DOC-18f682a3054d35c5` and `DOC-3c328f7374a079a9`, which share the same text, now agree on `authorized_capital`, so both cells carry their value. `label_cells_disputed_unresolved` goes from 125 to 123.
+  - **Protected truth:** compared with rc.12, no cell was removed, and 983 cells were added. Three values changed, on purpose: the `termination_notice_period` of `DOC-3ce2fb9a704b18e6`, `DOC-b830544e6b1bc115` and `DOC-d752cdcdcbe803e8` replaces rc.12's assist value ("at least 30 days", "at least Thirty (30) business days") with the fuller reviewed wording of the same clause. The correspondence, merger and insurance overlays, `gold_override_signoff.csv` and `header_restoration.csv` are byte-identical to rc.12.
+  - **Needs-human queue:** goes from 217 to 209 rows (214 to 206 cells). 8 cells close: the `authorized_capital` pair, and 6 notice periods that the stager no longer holds back because the builder states the same period under the assist's operator. None opens.
+  - **Coverage:** 45,753 of 50,299 cells, up from 44,770 in rc.12.
+  - rc.1 to rc.12 are unchanged.
+
 ### Added: staged production-scoring overlay `v9.3.1-rc.12` (contract and corporate label rounds)
 
 - `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.12/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder and labels commit `84360786` (local-mailroom-sandbox #474).
