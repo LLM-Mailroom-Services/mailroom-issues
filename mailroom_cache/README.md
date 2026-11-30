@@ -63,7 +63,12 @@ X"), and a role label before a name is trimmed ("the Supplier: X" becomes X). A 
 (`signing_date_policy` in the manifest): held back as disputed while it is pending, cleared or
 kept once it is recorded. From rc.15 `parties` also loses a defined term the text gives another
 listed party (`Sierra Mountain Minerals, Inc. ("SIERRA")` drops "SIERRA"); the alias of a party
-that is not listed is kept, as that party's only entry.
+that is not listed is kept, as that party's only entry. From rc.16 `parties` also loses a short
+name of a longer listed party ("McDATA" beside "McDATA CORPORATION", or a quoted "ELEPHANT TALK"
+beside "Elephant Talk Communication Holding AG"); correspondence header names split at a comma
+("Rodriguez", "Carlos") are joined back, `additional_recipients` loses the `recipient`, and a name
+that reads garbled in the header is queued; a contract `effective_date` copied from the
+`expiration_date`, with no evidence of its own, is unlabeled and queued.
 
 Some correspondence labels quote the original Enron email header (sender, recipients, date,
 subject). The cleaned corpus text dropped that header, so `queues/header_restoration.csv` lists
@@ -88,6 +93,7 @@ restores those lines into `doc_text`, so a model can read what the labels expect
 | `9.3.1-rc.13` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.13/` | production-overlay on `9.3.0`; sandbox labels `d9f0f83f` |
 | `9.3.1-rc.14` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.14/` | production-overlay on `9.3.0`; sandbox labels `1c6c65c6` |
 | `9.3.1-rc.15` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.15/` | production-overlay on `9.3.0`; sandbox labels `0756a7fd` |
+| `9.3.1-rc.16` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.16/` | production-overlay on `9.3.0`; sandbox labels `0756a7fd` |
 | `9.3.1-rc.2` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.2/` | production-overlay on `9.3.0`; sandbox labels `10c2adaf` |
 | `9.3.1-rc.3` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.3/` | production-overlay on `9.3.0`; sandbox labels `10c2adaf` |
 | `9.3.1-rc.4` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.4/` | production-overlay on `9.3.0`; sandbox labels `dbf16215` |
