@@ -80,6 +80,17 @@
       "base_release": "9.3.0",
       "channel": "pre-release",
       "kind": "production-overlay",
+      "labels_commit": "1c6c65c6edebbd58759989d9978d58eb435f00d4",
+      "manifest_sha256": "87066f860efbf6eea238c0ba9d45333c9acb4832d1d25093b04067a47c1b273e",
+      "path": "v9.3.0/pre-release/v9.3.1-rc.14",
+      "semver": "9.3.1-rc.14+hf.ff4ca546",
+      "status": "staged for the planned v10 release, not published: overlay/ is applied over the Hub v9.3 labels for production scoring; overrides await sign-off in queues/",
+      "version": "9.3.1-rc.14"
+    },
+    {
+      "base_release": "9.3.0",
+      "channel": "pre-release",
+      "kind": "production-overlay",
       "labels_commit": "10c2adaf4896ebe2b86f1d449e71ff89200622f6",
       "manifest_sha256": "3b960919dd4723374f10ce66331d519c123d1cb20c3d3f8f74a0e78e872ba10b",
       "path": "v9.3.0/pre-release/v9.3.1-rc.2",

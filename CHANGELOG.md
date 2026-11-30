@@ -6,6 +6,16 @@ refer to this repo's issues.
 
 ## [Unreleased]
 
+### Added: staged production-scoring overlay `v9.3.1-rc.14` (correspondence header labels)
+
+- `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.14/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder and labels commit `1c6c65c6` (local-mailroom-sandbox #503).
+  - **New labels:** the sandbox's production slices now read the Hub branch `correspondence-headers-v9.3` (`cb1e8c98`), where each Enron message's own header sits above its v9.3 text. A header-alignment round re-read correspondence `sender`, `recipient`, `additional_recipients` and `communication_date` from that header. A deterministic header rule and an independent model read were run, with 40 control documents and a source-reading review of all 145 disputes. The near-gold catalog was corrected to the same values, gated on the restored text.
+  - **Protected truth:** compared with rc.13, no cell is removed. 971 correspondence cells change on purpose (sender 369, recipient 305, communication_date 155, additional_recipients 142) and 1 `communication_date` is added: exactly the 972 reviewed header cells. The contract, corporate, merger and insurance overlays are unchanged.
+  - **Evidence:** labels keep their v9.3 document hash (all 3,301 match the Hub `content_sha256`). Header evidence quotes the restored header lines, so 5,177 offset spans locate in the restored text and the other 9,049 in the v9.3 text. None locates in neither.
+  - **Needs-human queue:** goes from 209 to 845 rows. The 636 new rows are all correspondence header cells where the older assist CSV disagrees with the reviewed header value. The builder value is kept, so these rows are informational. `header_restoration.csv` lists 995 documents (735 in rc.13).
+  - **Coverage:** 45,754 of 50,299 cells, up from 45,753.
+  - rc.1 to rc.13 are unchanged.
+
 ### Added: staged production-scoring overlay `v9.3.1-rc.13` (full-slice contract round and source audit)
 
 - `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.13/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder and labels commit `d9f0f83f` (local-mailroom-sandbox #479, after #478).
