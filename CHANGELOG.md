@@ -6,6 +6,16 @@ refer to this repo's issues.
 
 ## [Unreleased]
 
+### Added: staged production-scoring overlay `v9.3.1-rc.15` (contract parties without defined-term aliases; correspondence intent round)
+
+- `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.15/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder commit `644b7804` (labels commit `0756a7fd`), with the stager rule from local-mailroom-sandbox #521.
+  - **Repaired labels:** CUAD's Parties spans listed a party's defined term (`"SIERRA"`, `"FIIOC"`, `"the Fund"`) as a separate party next to its full name. The stager now drops an element that the text defines in a parenthetical right after another listed party's name; an alias of a party that is not listed is kept. 244 contract `parties` cells lose 352 such elements, and none is emptied. Re-scoring the sandbox's `production-slice-0100-r3` contract predictions on the corrected cells raises the three affected documents (0.876 → 0.922, 0.745 → 0.782, 0.656 → 0.706).
+  - **New labels:** the sandbox's correspondence intent round on dev and calibration (local-mailroom-sandbox #509): 134 `intent` cells added and 1 changed. 5 earlier reviewed `intent` values that the round's admission withdrew (`drop_existing.json`) fall back to the Hub value.
+  - **Protected truth:** compared with rc.14, no other cell changes. The corporate, merger and insurance overlays and `header_restoration.csv` are unchanged. All 3,301 overlay records match the Hub `content_sha256`, and all 14,600 offset spans locate in the v9.3 or the header-restored text.
+  - **Queues:** `needs_human.csv` goes from 845 to 985 rows: 140 informational `intent` rows where the older assist CSV disagrees with the reviewed value (the builder value is kept). One queued same-text `parties` conflict shows its alias-free value. `gold_override_signoff.csv` goes from 1,069 to 1,198 rows (135 `intent` overrides added, 6 withdrawn).
+  - **Coverage:** 45,754 of 50,299 cells, unchanged.
+  - rc.1 to rc.14 are unchanged.
+
 ### Added: staged production-scoring overlay `v9.3.1-rc.14` (correspondence header labels)
 
 - `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.14/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder and labels commit `1c6c65c6` (local-mailroom-sandbox #503).
