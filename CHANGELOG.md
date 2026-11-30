@@ -6,6 +6,17 @@ refer to this repo's issues.
 
 ## [Unreleased]
 
+### Added: staged production-scoring overlay `v9.3.1-rc.16` (short party names, header recipient names, copied effective dates)
+
+- `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.16/` is a new cut. It is built from the same inputs as rc.15 (sandbox builder `644b7804`, labels commit `0756a7fd`) with the stager rules from local-mailroom-sandbox #524, which an audit of rc.15's labels called for.
+  - **Contract `parties`:** a short name of a longer listed party is dropped: the party without its corporate form (`McDATA` beside `McDATA CORPORATION`) or a quoted defined term the party's name starts with (`"ELEPHANT TALK"` beside `Elephant Talk Communication Holding AG`). 45 cells lose 55 elements; none is emptied.
+  - **Correspondence `additional_recipients`:** 24 cells change. Header names that were split at a comma (`"Rodriguez", "Carlos"`) are joined back as `Carlos Rodriguez` in 16, never repeating a name the list already holds; 8 lose a name that is the message's `recipient`.
+  - **Contract `effective_date`:** 4 generated values that were the `expiration_date` copied over, with no evidence of their own, are unlabeled. Their Hub value is empty, so the cells are not scored.
+  - **Protected truth:** compared with rc.15, only those 73 cells change. The corporate, merger and insurance overlays, `gold_override_signoff.csv` and `header_restoration.csv` are unchanged. All 3,301 records match the Hub `content_sha256`.
+  - **Queues:** `needs_human.csv` goes from 985 to 997 rows: the 4 effective dates, and 8 correspondence cells whose header name reads merged or garbled (`Daniel C Rider dfarmer`), kept as is.
+  - **Coverage:** 45,750 of 50,299 cells, down from 45,754 (the 4 unlabeled dates).
+  - rc.1 to rc.15 are unchanged.
+
 ### Added: staged production-scoring overlay `v9.3.1-rc.15` (contract parties without defined-term aliases; correspondence intent round)
 
 - `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.15/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder commit `644b7804` (labels commit `0756a7fd`), with the stager rule from local-mailroom-sandbox #521.
