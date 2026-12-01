@@ -1,0 +1,191 @@
+{
+  "assist_join": {
+    "kept_builder_duplicate_keeper": 1,
+    "kept_builder_only": 2710,
+    "kept_builder_subclass_review": 325,
+    "notice_filled": 1,
+    "notice_refused_terms": 38,
+    "notice_same_terms": 134,
+    "notice_terms_added": 12,
+    "notice_terms_total": 14,
+    "queued_notice": 15,
+    "queued_other_field": 1082
+  },
+  "base_hf": {
+    "data_revision": "7fd99b406ab1b627f43602dd6a3af5fb5b7a3ac5",
+    "dataset": "Lucius-Morningstar/mailroom-dataset",
+    "hf_tag": "v9.3",
+    "tag_commit": "ff4ca546d4346991628c2616ae014afc15e9fe04"
+  },
+  "base_release": "9.3.0",
+  "channel": "pre-release",
+  "coverage": {
+    "cells_labeled": 46815,
+    "cells_labeled_hub_v9_3": 24812,
+    "cells_targeted": 50545,
+    "completeness": 0.9262
+  },
+  "files": {
+    "builder/mailroom_dataset_v9.3_label_repaired.csv": {
+      "bytes": 4285240,
+      "lines": 3365,
+      "sha256": "6a42b93d3f0d82e4e318f55785e18d31e17f073b8418410bc04a1afc5593fb94"
+    },
+    "builder/mailroom_dataset_v9.3_label_repaired_field_completeness.csv": {
+      "bytes": 8786,
+      "lines": 106,
+      "sha256": "cb090d96366f90517f00fd3c08561e11d8a4341e87e60a6b40401bc157908500"
+    },
+    "builder/mailroom_dataset_v9.3_label_repaired_label_provenance.csv": {
+      "bytes": 16752278,
+      "lines": 50608,
+      "sha256": "ef8fea9dc61b4bc758990893e8f9c1bb8d64c90405a5a32a4e3f402a148a1b25"
+    },
+    "builder/mailroom_dataset_v9.3_label_repaired_summary.json": {
+      "bytes": 5083,
+      "sha256": "6611b0fd8d26bd10741145f51272645bfe600671222efe4b17897fe2c8fb2790"
+    },
+    "master/mailroom_dataset_v9.3.1-rc.18_field_completeness.csv": {
+      "bytes": 8685,
+      "lines": 106,
+      "sha256": "39710152ea6d32ca917c91b31294753fc098f43436d2dd9c0d4d65648e7f2861"
+    },
+    "master/mailroom_dataset_v9.3.1-rc.18_label_provenance.csv": {
+      "bytes": 16699926,
+      "lines": 50608,
+      "sha256": "25d2854dfa70217f61062fe482803cba1411e09eb1132c11a0d59a5b0ba25860"
+    },
+    "master/mailroom_dataset_v9.3.1-rc.18_labels.csv": {
+      "bytes": 4158302,
+      "lines": 3365,
+      "sha256": "0f35c67a612f64b9a1985fee65e638825268b6de64a920714606c953b54f4968"
+    },
+    "master/mailroom_dataset_v9.3.1-rc.18_summary.json": {
+      "bytes": 6569,
+      "sha256": "ca7053606498fd2b994599474b64859a6cb35458c07e970aae2f5a269d7d11e8"
+    },
+    "overlay/contract.jsonl": {
+      "bytes": 2680174,
+      "lines": 600,
+      "sha256": "deac0d046de813dea584476ec58cbd73e2b7fa17bfbbeac2bd71716f8a41dc2b"
+    },
+    "overlay/corporate_record.jsonl": {
+      "bytes": 962805,
+      "lines": 449,
+      "sha256": "5a99da19170783e5f18636a9e3f2e0b268c7b4212a560f2ba7e57ca15f5384d2"
+    },
+    "overlay/correspondence.jsonl": {
+      "bytes": 4308633,
+      "lines": 1000,
+      "sha256": "c0c5396fe331473c20048063d1f48f273a0addd4daf74d3f4c72d32deb196861"
+    },
+    "overlay/insurance_claim.jsonl": {
+      "bytes": 359734,
+      "lines": 1100,
+      "sha256": "8c3fc2129c7d1c5ce35f3d8f39795ca0223d8931dedf190773385e25a54b515d"
+    },
+    "overlay/merger_agreement.jsonl": {
+      "bytes": 753399,
+      "lines": 152,
+      "sha256": "36b014e3ca65e12baa83af5e3da7728cf54ba0356dd240662ab2bf7537402658"
+    },
+    "queues/gold_override_signoff.csv": {
+      "bytes": 227061,
+      "lines": 1293,
+      "sha256": "50218c3c375f90d26c9062c28e780b45ebe9019da74d48f6ef5314b4516800cd"
+    },
+    "queues/header_restoration.csv": {
+      "bytes": 749209,
+      "lines": 996,
+      "sha256": "42eb35bafec4f6b41b48a1374651524f04016b22c190c6ad4fe7895297b239d1"
+    },
+    "queues/needs_human.csv": {
+      "bytes": 206515,
+      "lines": 1221,
+      "sha256": "7619de9ac68644b451e4f1261a559465293500b5293d62264dbe35718625822d"
+    }
+  },
+  "header_restoration": {
+    "documents": 995,
+    "file": "queues/header_restoration.csv",
+    "note": "correspondence labels that quote the original Enron email header, which the corpus text lost in cleaning; the next release restores these header lines into doc_text"
+  },
+  "inputs_sha256": {
+    "assist": "e9fbb9e660cd347256d9173998f311ef938ae7c64f6078ae2b6a54bf8da88431",
+    "builder_labels": "6a42b93d3f0d82e4e318f55785e18d31e17f073b8418410bc04a1afc5593fb94",
+    "builder_provenance": "ef8fea9dc61b4bc758990893e8f9c1bb8d64c90405a5a32a4e3f402a148a1b25",
+    "builder_script": "95c9fd380012fe1c8f4114b906c1e88b8e20ec52345182e1b20df6194dc85b1e",
+    "corpus": "8a5f0ce26067cef4fa958f5aa53035d6dbd63d0eba9455b3c1f8b5ab509ad45f",
+    "header_source": "41971424e0344eabbf98aa5d5b16a3cf72f4e59b21d8e934fb2119837ae31c77",
+    "interim_audit": "6c295448dbee4eae69e21871cb94707b401a0d77fd4dbc8a01f901c89799bb9a",
+    "validation_corrections": "88165313eb94598c75aa4bc654438a1496458aef5d0006eef5465dadc2de6429"
+  },
+  "kind": "production-overlay",
+  "magnitude_repair": {
+    "magnitude_cells_repaired": 12,
+    "magnitude_phrases_repaired": 12,
+    "magnitude_unresolved": 1
+  },
+  "overlay": {
+    "contract": {
+      "documents": 600,
+      "labels": 8386,
+      "overrides": 9
+    },
+    "corporate_record": {
+      "documents": 449,
+      "labels": 2681,
+      "overrides": 99
+    },
+    "correspondence": {
+      "documents": 1000,
+      "labels": 9181,
+      "overrides": 1182
+    },
+    "insurance_claim": {
+      "documents": 1100,
+      "labels": 1100,
+      "overrides": 0
+    },
+    "merger_agreement": {
+      "documents": 152,
+      "labels": 1787,
+      "overrides": 2
+    }
+  },
+  "queues": {
+    "gold_override_signoff": 1292,
+    "header_restoration": 995,
+    "needs_human": 1220
+  },
+  "schema": "mailroom-cache/v1",
+  "semver": "9.3.1-rc.18+hf.ff4ca546",
+  "signing_date_policy": "clear",
+  "source": {
+    "builder": "reports/datasets/mailroom-dataset-v9.3-label-repaired/build_label_repaired.py",
+    "builder_commit": "ccdad3efa846c2346d319ef8055f4429442c492e",
+    "builder_outputs": "builder/",
+    "labels_commit": "7657cc8732e08bd82696ac44b6556ee54cba5c89",
+    "repo": "Exios66/local-mailroom-sandbox",
+    "stager": "scripts/stage_label_overlay.py"
+  },
+  "status": "staged for the planned v10 release, not published: overlay/ is applied over the Hub v9.3 labels for production scoring; overrides await sign-off in queues/",
+  "validation_repair": {
+    "cuad_family_canonical": 600,
+    "effective_date_is_expiration": 4,
+    "entity_list_deduplicated": 11,
+    "governing_law_clause_queued": 10,
+    "governing_law_jurisdiction": 226,
+    "keyword_metadata_stripped": 904,
+    "name_capture_unlabeled": 2,
+    "name_lead_in_trimmed": 2,
+    "partial_date_unlabeled": 7,
+    "parties_cleaned": 439,
+    "recipient_garbled_queued": 8,
+    "recipient_names_repaired": 24,
+    "same_text_conflict": 9,
+    "signing_date_not_effective_date": 70,
+    "validation_review": 73
+  },
+  "version": "9.3.1-rc.18"
+}
