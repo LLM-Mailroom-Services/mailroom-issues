@@ -6,6 +6,16 @@ refer to this repo's issues.
 
 ## [Unreleased]
 
+### Added: staged production-scoring overlay `v9.3.1-rc.17` (dev label repairs, merger `agreement_date`, signing date is not the effective date)
+
+- `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.17/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder commit `690a760f` (labels commit `a9cee5a2`). It carries the dev label repairs made since rc.16 (local-mailroom-sandbox #531 to #534, #539).
+  - **Dev:** 1,547 cells on 262 documents change (987 added, 475 changed, 85 removed), mostly contract and merger fields re-read from the document text with evidence. That includes 43 merger `agreement_date` labels (a sandbox schema extension) and 65 contract `effective_date` documented absences where the document states only a signing date; 13 contract `effective_date` values that were the signing date are removed.
+  - **Heldout and calibration:** 43 heldout and 26 calibration mergers gain a documented absence for `effective_date` (validation rule: a merger agreement states an effective time at closing, not an effective date). Their Hub value is empty, so no value is overridden, but a predicted `effective_date` on them is now a false positive. Merger scores on those sets are not comparable across the cut. No other heldout or calibration cell changes.
+  - **Protected truth:** all 3,301 overlay records match the Hub `content_sha256`. `gold_override_signoff.csv` (1,198) and `header_restoration.csv` (995) are unchanged.
+  - **Queues:** `needs_human.csv` goes from 997 to 1,185 rows.
+  - **Coverage:** 46,721 of 50,451 cells (92.6%), up from 45,750 of 50,299 (the merger extension field adds 152 targeted cells).
+  - rc.1 to rc.16 are unchanged.
+
 ### Added: staged production-scoring overlay `v9.3.1-rc.16` (short party names, header recipient names, copied effective dates)
 
 - `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.16/` is a new cut. It is built from the same inputs as rc.15 (sandbox builder `644b7804`, labels commit `0756a7fd`) with the stager rules from local-mailroom-sandbox #524, which an audit of rc.15's labels called for.

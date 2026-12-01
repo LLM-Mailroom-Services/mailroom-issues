@@ -94,6 +94,7 @@ restores those lines into `doc_text`, so a model can read what the labels expect
 | `9.3.1-rc.14` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.14/` | production-overlay on `9.3.0`; sandbox labels `1c6c65c6` |
 | `9.3.1-rc.15` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.15/` | production-overlay on `9.3.0`; sandbox labels `0756a7fd` |
 | `9.3.1-rc.16` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.16/` | production-overlay on `9.3.0`; sandbox labels `0756a7fd` |
+| `9.3.1-rc.17` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.17/` | production-overlay on `9.3.0`; sandbox labels `a9cee5a2` |
 | `9.3.1-rc.2` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.2/` | production-overlay on `9.3.0`; sandbox labels `10c2adaf` |
 | `9.3.1-rc.3` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.3/` | production-overlay on `9.3.0`; sandbox labels `10c2adaf` |
 | `9.3.1-rc.4` | pre-release | `v9.3.0/pre-release/v9.3.1-rc.4/` | production-overlay on `9.3.0`; sandbox labels `dbf16215` |

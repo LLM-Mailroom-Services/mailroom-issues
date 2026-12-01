@@ -1,0 +1,170 @@
+{
+  "assist_join": {
+    "kept_builder_duplicate_keeper": 1,
+    "kept_builder_only": 2710,
+    "kept_builder_subclass_review": 137,
+    "notice_filled": 1,
+    "notice_refused_terms": 38,
+    "notice_same_terms": 134,
+    "notice_terms_added": 12,
+    "notice_terms_total": 14,
+    "queued_notice": 15,
+    "queued_other_field": 1047
+  },
+  "builder_outputs_sha256": {
+    "mailroom_dataset_v9.3_label_repaired.csv": "ba55a04d620a1262e02e0e2775f5e06223fe5be2292a7d2775ed5ec18e48dbb4",
+    "mailroom_dataset_v9.3_label_repaired_field_completeness.csv": "f465025dea77bb56129fe1e2ac19c46da6cf195f8785d32e16b8f9a125923f88",
+    "mailroom_dataset_v9.3_label_repaired_label_provenance.csv": "4b92fe488e975438cb45d93c6d28fedda0c1362b645c16bef081be31329e4700"
+  },
+  "chosen_source_counts": {
+    "assist_upload": 1,
+    "cuad_span": 211,
+    "generated_derived": 5633,
+    "generated_rule": 769,
+    "gold_candidate": 385,
+    "hub_v9.3": 23680,
+    "interim_correction": 44,
+    "interim_derived": 836,
+    "interim_gate": 317,
+    "interim_reviewed": 2994,
+    "near_gold_reviewed": 4347,
+    "near_gold_two_pass": 6437,
+    "owner_review": 8,
+    "subclass_review": 66,
+    "validation_review": 19,
+    "validation_rule": 974
+  },
+  "class_counts": {
+    "contract": 600,
+    "corporate_record": 450,
+    "correspondence": 1000,
+    "insurance_claim": 1100,
+    "merger_agreement": 152
+  },
+  "conflicts_resolved": 723,
+  "dataset": "Lucius-Morningstar/mailroom-dataset",
+  "documents": 3302,
+  "duplicate_rows_flagged": 13,
+  "inputs_sha256": {
+    "config/extraction/subclass_schemas.json": "abe86ae3afc4ff43c8f40c0670e31577f08e7714dd7e16f88dd9be02856123f2",
+    "data/cache/Lucius-Morningstar__mailroom-dataset__ff4ca546d434/ground_truth_all.jsonl": "8a5f0ce26067cef4fa958f5aa53035d6dbd63d0eba9455b3c1f8b5ab509ad45f",
+    "data/labels/gold-overlay/contract.jsonl": "43f78e04248653bbe48b79886eaf95e16cb6979c9a5d69a6681ea31d09190851",
+    "data/labels/gold-overlay/corporate_record.jsonl": "ea1808f56ba58221dacda7a4673d4f8569183d1667e4ddc596b34253e91f243e",
+    "data/labels/gold-overlay/correspondence.jsonl": "55dc2afac2ddba9052fef80cbac69accdd5cb5fa8ca419834c41a21a42a28aad",
+    "data/labels/gold-overlay/merger_agreement.jsonl": "8f038ff111bf35d183a9231e2ecdfd238eb2e79d000a3b85dee2bb8537d04f44",
+    "data/labels/gold/contract.jsonl": "9db6d6b3614023ebdd11af4545e58a8f446c10e8a730d07a9d130f155e42a404",
+    "data/labels/gold/corporate_record.jsonl": "a9efbf8e643538faed5499390ae5bd089020586186ef5f97b428fd3f7cc72a69",
+    "data/labels/gold/correspondence.jsonl": "904f02ad95a92d303dfa172b6e20cb6c9a778337565ab183fafcc2a70468826b",
+    "data/labels/gold/merger_agreement.jsonl": "fd52dea4847a7dc3c448e8d5c9ce67124a6e6e0a5cf2ecd7370816e74de796cf",
+    "data/labels/interim/contract.jsonl": "17802d8b410cf32efffe6bd758365ef13ce2e6353c40079bcde088538c0aff44",
+    "data/labels/interim/corporate_record.jsonl": "ce4a58b56ef7d69bb7e0227e63213ab382a5bc24356dd5605594627badfff495",
+    "data/labels/interim/correspondence.jsonl": "41971424e0344eabbf98aa5d5b16a3cf72f4e59b21d8e934fb2119837ae31c77",
+    "data/labels/interim/insurance_claim.jsonl": "5396ceb39cd72f110184212adbecf28167d0e868a9d1b189741a164377230c97",
+    "data/labels/interim/merger_agreement.jsonl": "033732dc412f2fc4594283e909d42c3e9a55e27dd623ba7d1ea5862c41be1753",
+    "data/labels/review/human_reviews.jsonl": "05244782961983ceb741946ee25aa89ce45b5726dc0de9c2dbfe3b50b7624a1b",
+    "data/labels/review/subclass_corrections.jsonl": "c42b2f4939597e3408c949cc08bdd62d1ffc6b7371766fb2196c2adac0378e5b",
+    "hf-snapshot/ff4ca546d4346991628c2616ae014afc15e9fe04/parquet/ground_truth/test/test-00000-of-00001.parquet": "769334cf81c2dc6dc9c64dc30f8676794adc48b2b8df19f013d19d337116f75a",
+    "hf-snapshot/ff4ca546d4346991628c2616ae014afc15e9fe04/parquet/ground_truth/train/train-00000-of-00001.parquet": "2b30be9e2f864f86a3c42c2d5fa6237bfd4e2210f82a0883bc3de6da9c9601d2"
+  },
+  "label_cells_disputed_unresolved": 10,
+  "label_cells_labeled_hub_v9_3": 24812,
+  "label_cells_labeled_repaired": 46721,
+  "label_cells_targeted": 50451,
+  "label_cells_unlabeled": 3720,
+  "magnitude_repair": {
+    "magnitude_cells_repaired": 12,
+    "magnitude_phrases_repaired": 12,
+    "magnitude_unresolved": 1
+  },
+  "nan_placeholders_dropped": 2100,
+  "needs_human": 1185,
+  "outputs_sha256": {
+    "mailroom_dataset_v9.3.1-rc.17_field_completeness.csv": "d30ad77259a2ef4d74c7f3bd6ceb31c2dddf0c1a22fa2d8d1245f6d8f3464ca0",
+    "mailroom_dataset_v9.3.1-rc.17_label_provenance.csv": "0e85c7ef7472ec6e8db3a3242cb6b533b5e28ba0bf77eba5035f9bbcac70248a",
+    "mailroom_dataset_v9.3.1-rc.17_labels.csv": "737689dec4b917cb42c4f9c36b401b0650b2f9f98102869a9c6ed5149f411047"
+  },
+  "release": "v9.3",
+  "revision": "ff4ca546d4346991628c2616ae014afc15e9fe04",
+  "source_weights": {
+    "cuad_span": {
+      "tie_rank": 8,
+      "weight": 1.5
+    },
+    "generated_derived": {
+      "tie_rank": 7,
+      "weight": 2.0
+    },
+    "generated_rule": {
+      "tie_rank": 10,
+      "weight": 1.0
+    },
+    "gold_candidate": {
+      "tie_rank": 9,
+      "weight": 1.0
+    },
+    "gold_disputed": {
+      "tie_rank": 11,
+      "weight": 0.5
+    },
+    "hub_v9.3": {
+      "tie_rank": 5,
+      "weight": 2.0
+    },
+    "interim_correction": {
+      "tie_rank": 2,
+      "weight": 3.0
+    },
+    "interim_derived": {
+      "tie_rank": 6,
+      "weight": 2.0
+    },
+    "interim_disputed": {
+      "tie_rank": 11,
+      "weight": 0.5
+    },
+    "interim_gate": {
+      "tie_rank": 8,
+      "weight": 1.5
+    },
+    "interim_reviewed": {
+      "tie_rank": 1,
+      "weight": 3.0
+    },
+    "near_gold_reviewed": {
+      "tie_rank": 3,
+      "weight": 3.0
+    },
+    "near_gold_two_pass": {
+      "tie_rank": 4,
+      "weight": 2.0
+    },
+    "owner_review": {
+      "tie_rank": 0,
+      "weight": 99.0
+    },
+    "subclass_review": {
+      "tie_rank": 1,
+      "weight": 3.0
+    }
+  },
+  "stale_overlay_records_skipped": {},
+  "subclass_changed": 66,
+  "validation_repair": {
+    "cuad_family_canonical": 600,
+    "effective_date_is_expiration": 4,
+    "entity_list_deduplicated": 11,
+    "governing_law_clause_queued": 10,
+    "governing_law_jurisdiction": 226,
+    "keyword_metadata_stripped": 904,
+    "name_capture_unlabeled": 2,
+    "name_lead_in_trimmed": 2,
+    "partial_date_unlabeled": 7,
+    "parties_cleaned": 439,
+    "recipient_garbled_queued": 8,
+    "recipient_names_repaired": 24,
+    "same_text_conflict": 9,
+    "signing_date_not_effective_date": 70,
+    "validation_review": 73
+  },
+  "values_moved_by_reviewed_precedence": {}
+}
