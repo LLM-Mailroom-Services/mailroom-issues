@@ -10,10 +10,10 @@ refer to this repo's issues.
 
 - `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.18/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder commit `ccdad3ef` (local-mailroom-sandbox #571), with the same assist CSV and corpus as rc.17.
   - **Corporate `instrument_kind`:** 11 dev labels that held the instrument's title ("Specimen Class A Common Stock Certificate") now hold the schema kind the scorer compares (9 `registration rights`, 2 `specimen stock`).
-  - **Correspondence `subclass`:** the 94 reviewed subclass corrections from the correspondence intent round (local-mailroom-sandbox #509; 87 dev and 7 calibration documents) are now in the cut. Their Hub subclass is empty, so each is listed in `gold_override_signoff.csv` (1,198 to 1,292 rows).
+  - **Correspondence `subclass`:** the 94 reviewed subclass corrections from the correspondence intent round (local-mailroom-sandbox #509; 87 dev and 7 calibration documents) are now in the cut. Each overrides a different Hub subclass, so each is listed in `gold_override_signoff.csv` (1,198 to 1,292 rows). The `communication_type` derived from the subclass changes value on 35 of those documents; on the other 59 only its source or agreement changes.
   - **Heldout:** no cell changes on the runbook-v2 heldout split.
-  - **Protected truth:** compared with rc.17, only those 199 cells (11 `instrument_kind`, 94 `subclass`, 94 matching `communication_type`) change. All 3,301 records match the Hub `content_sha256`. `header_restoration.csv` is unchanged.
-  - **Queues:** `needs_human.csv` goes from 1,185 to 1,220 rows: 35 correspondence `communication_type` cells where the older assist CSV disagrees with the reviewed subclass (builder kept).
+  - **Protected truth:** compared with rc.17, only those 199 cells (11 `instrument_kind`, 94 `subclass`, 94 `communication_type`, 35 of them in value) change. All 3,301 records match the Hub `content_sha256`. `header_restoration.csv` is unchanged.
+  - **Queues:** `needs_human.csv` goes from 1,185 to 1,220 rows: the 35 correspondence `communication_type` values that moved with the reviewed subclass, which the older assist CSV disagrees with (builder kept).
   - **Coverage:** 46,815 of 50,545 cells (92.6%), up from 46,721 of 50,451.
   - rc.1 to rc.17 are unchanged.
 
