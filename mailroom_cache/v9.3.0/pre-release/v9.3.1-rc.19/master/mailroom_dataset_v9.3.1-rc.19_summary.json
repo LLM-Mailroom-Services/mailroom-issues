@@ -1,0 +1,171 @@
+{
+  "assist_join": {
+    "kept_builder_duplicate_keeper": 1,
+    "kept_builder_only": 2825,
+    "kept_builder_subclass_review": 325,
+    "notice_filled": 1,
+    "notice_refused_terms": 38,
+    "notice_same_terms": 134,
+    "notice_terms_added": 12,
+    "notice_terms_total": 14,
+    "queued_notice": 15,
+    "queued_other_field": 1162
+  },
+  "builder_outputs_sha256": {
+    "mailroom_dataset_v9.3_label_repaired.csv": "c721c6713f5af911557c3965dab461511e567b861f102d2be4c6a0314bc57df4",
+    "mailroom_dataset_v9.3_label_repaired_field_completeness.csv": "dd99846d1967193d9fa63c76e725e3f16b8ea46037a6011b6a1a6a07c10ed9f4",
+    "mailroom_dataset_v9.3_label_repaired_label_provenance.csv": "fb87904b4d1bbe1e1e0e2a4809f3beaddc025dc9f5d603e6ae669a9b032f882b"
+  },
+  "chosen_source_counts": {
+    "assist_upload": 1,
+    "cuad_span": 211,
+    "generated_derived": 5631,
+    "generated_rule": 884,
+    "gold_candidate": 385,
+    "hub_v9.3": 23680,
+    "interim_correction": 44,
+    "interim_derived": 836,
+    "interim_gate": 317,
+    "interim_reviewed": 2994,
+    "near_gold_reviewed": 4361,
+    "near_gold_two_pass": 6425,
+    "owner_review": 8,
+    "subclass_review": 160,
+    "validation_review": 19,
+    "validation_rule": 974
+  },
+  "class_counts": {
+    "contract": 600,
+    "corporate_record": 450,
+    "correspondence": 1000,
+    "insurance_claim": 1100,
+    "merger_agreement": 152
+  },
+  "conflicts_resolved": 829,
+  "dataset": "Lucius-Morningstar/mailroom-dataset",
+  "documents": 3302,
+  "duplicate_rows_flagged": 13,
+  "inputs_sha256": {
+    "config/extraction/subclass_schemas.json": "777bb7a4782106bee737307e41df93245ccaf611eec3f9d5c20cc9965b558948",
+    "data/cache/Lucius-Morningstar__mailroom-dataset__ff4ca546d434/ground_truth_all.jsonl": "8a5f0ce26067cef4fa958f5aa53035d6dbd63d0eba9455b3c1f8b5ab509ad45f",
+    "data/labels/gold-overlay/contract.jsonl": "8233811a775d5283a8438caec6c6a900c4fc1d486bda59ba641940130b80b907",
+    "data/labels/gold-overlay/corporate_record.jsonl": "b25f78463599ab21f54c958a497e56c6216d8f9864b42f33a15f539335062e3d",
+    "data/labels/gold-overlay/correspondence.jsonl": "6e5820323fe47f6fbad7e8a7a1f90754611e9f60a7028258c53474fb1b96dc9e",
+    "data/labels/gold-overlay/merger_agreement.jsonl": "86e718ea979aa8399093d8263bdb5c386e3441ed0e5892425710a67f84447e45",
+    "data/labels/gold/contract.jsonl": "473208c94521cd741d9a1b64eb4d9d6d368fa70ab03717cfcfa2c53fc735a274",
+    "data/labels/gold/corporate_record.jsonl": "afb9697e832e07f98a138ad00ba0622240cce1763526aa88d2d55f6c8bb3c063",
+    "data/labels/gold/correspondence.jsonl": "904f02ad95a92d303dfa172b6e20cb6c9a778337565ab183fafcc2a70468826b",
+    "data/labels/gold/merger_agreement.jsonl": "fd52dea4847a7dc3c448e8d5c9ce67124a6e6e0a5cf2ecd7370816e74de796cf",
+    "data/labels/interim/contract.jsonl": "17802d8b410cf32efffe6bd758365ef13ce2e6353c40079bcde088538c0aff44",
+    "data/labels/interim/corporate_record.jsonl": "ce4a58b56ef7d69bb7e0227e63213ab382a5bc24356dd5605594627badfff495",
+    "data/labels/interim/correspondence.jsonl": "41971424e0344eabbf98aa5d5b16a3cf72f4e59b21d8e934fb2119837ae31c77",
+    "data/labels/interim/insurance_claim.jsonl": "5396ceb39cd72f110184212adbecf28167d0e868a9d1b189741a164377230c97",
+    "data/labels/interim/merger_agreement.jsonl": "033732dc412f2fc4594283e909d42c3e9a55e27dd623ba7d1ea5862c41be1753",
+    "data/labels/review/human_reviews.jsonl": "05244782961983ceb741946ee25aa89ce45b5726dc0de9c2dbfe3b50b7624a1b",
+    "data/labels/review/label_notes.jsonl": "9c515a1894934fcae796646f1af4593d72e3f29dac953a155ac86ecd74b9174a",
+    "data/labels/review/subclass_corrections.jsonl": "54ed3c7bf4472ac2bac31e0736f83e5f1c43ce9367422b630957590b2c183ec5",
+    "hf-snapshot/ff4ca546d4346991628c2616ae014afc15e9fe04/parquet/ground_truth/test/test-00000-of-00001.parquet": "769334cf81c2dc6dc9c64dc30f8676794adc48b2b8df19f013d19d337116f75a",
+    "hf-snapshot/ff4ca546d4346991628c2616ae014afc15e9fe04/parquet/ground_truth/train/train-00000-of-00001.parquet": "2b30be9e2f864f86a3c42c2d5fa6237bfd4e2210f82a0883bc3de6da9c9601d2"
+  },
+  "label_cells_disputed_unresolved": 10,
+  "label_cells_labeled_hub_v9_3": 24812,
+  "label_cells_labeled_repaired": 46930,
+  "label_cells_targeted": 50545,
+  "label_cells_unlabeled": 3605,
+  "magnitude_repair": {
+    "magnitude_cells_repaired": 12,
+    "magnitude_phrases_repaired": 12,
+    "magnitude_unresolved": 1
+  },
+  "nan_placeholders_dropped": 2100,
+  "needs_human": 1300,
+  "outputs_sha256": {
+    "mailroom_dataset_v9.3.1-rc.19_field_completeness.csv": "bc6a023a904a7bf053c3a1fcb64c04b253824556ca617a01d0980c98b8682b81",
+    "mailroom_dataset_v9.3.1-rc.19_label_provenance.csv": "fd31b6a84206e8f6eaf3a02fad2f099ebc69e4dffddd1b686e878f436e14ce25",
+    "mailroom_dataset_v9.3.1-rc.19_labels.csv": "315aadb41099014e7e9fa1ad7d77d444853689ce0323b3e60097a604e7b62d75"
+  },
+  "release": "v9.3",
+  "revision": "ff4ca546d4346991628c2616ae014afc15e9fe04",
+  "source_weights": {
+    "cuad_span": {
+      "tie_rank": 8,
+      "weight": 1.5
+    },
+    "generated_derived": {
+      "tie_rank": 7,
+      "weight": 2.0
+    },
+    "generated_rule": {
+      "tie_rank": 10,
+      "weight": 1.0
+    },
+    "gold_candidate": {
+      "tie_rank": 9,
+      "weight": 1.0
+    },
+    "gold_disputed": {
+      "tie_rank": 11,
+      "weight": 0.5
+    },
+    "hub_v9.3": {
+      "tie_rank": 5,
+      "weight": 2.0
+    },
+    "interim_correction": {
+      "tie_rank": 2,
+      "weight": 3.0
+    },
+    "interim_derived": {
+      "tie_rank": 6,
+      "weight": 2.0
+    },
+    "interim_disputed": {
+      "tie_rank": 11,
+      "weight": 0.5
+    },
+    "interim_gate": {
+      "tie_rank": 8,
+      "weight": 1.5
+    },
+    "interim_reviewed": {
+      "tie_rank": 1,
+      "weight": 3.0
+    },
+    "near_gold_reviewed": {
+      "tie_rank": 3,
+      "weight": 3.0
+    },
+    "near_gold_two_pass": {
+      "tie_rank": 4,
+      "weight": 2.0
+    },
+    "owner_review": {
+      "tie_rank": 0,
+      "weight": 99.0
+    },
+    "subclass_review": {
+      "tie_rank": 1,
+      "weight": 3.0
+    }
+  },
+  "stale_overlay_records_skipped": {},
+  "subclass_changed": 160,
+  "validation_repair": {
+    "cuad_family_canonical": 600,
+    "effective_date_is_expiration": 4,
+    "entity_list_deduplicated": 12,
+    "governing_law_clause_queued": 10,
+    "governing_law_jurisdiction": 226,
+    "keyword_metadata_stripped": 904,
+    "name_capture_unlabeled": 2,
+    "name_lead_in_trimmed": 2,
+    "partial_date_unlabeled": 7,
+    "parties_cleaned": 439,
+    "recipient_garbled_queued": 8,
+    "recipient_names_repaired": 24,
+    "same_text_conflict": 9,
+    "signing_date_not_effective_date": 70,
+    "validation_review": 73
+  },
+  "values_moved_by_reviewed_precedence": {}
+}
