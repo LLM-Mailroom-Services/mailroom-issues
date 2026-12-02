@@ -6,6 +6,19 @@ refer to this repo's issues.
 
 ## [Unreleased]
 
+### Added: staged production-scoring overlay `v9.3.1-rc.19` (contract party/signer conventions, CUAD term/renewal split, appended-instrument signers)
+
+- `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.19/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder commit `bf63fc84` (local-mailroom-sandbox #591, #593), with the same assist CSV and corpus as rc.18.
+  - **Contract and merger `signatories`:** the builder's signer rule reads every column of a side-by-side `By: /s/` block (#591). 116 cells gain a value (38 contract, 78 merger) and 18 gain missed signers. Owner ruling: someone who signs only an appended guaranty, acknowledgment, consent or joinder is not a signatory. Two contract labels are corrected for that (#593), and the rule stops at an appended instrument.
+  - **Contract `term_length` and `renewal_terms`:** a CUAD span stating both the initial term and its renewal is split between the two fields (28 term and 31 renewal cells; one renewal fragment is removed). One dev document gains a reviewed `term_length`.
+  - **Reviewed corrections:** one dev contract `parties` (a guarantor that signs for a limited purpose is not a party) and one dev `termination_notice_period` (the renewal sentence removed).
+  - **Changed cells:** 493 on 455 documents compared with rc.18. 199 change in value (35 dev, 42 calibration, 122 held-out on 108 documents). The other 294 are `signatories` evidence or agreement only, with no value change (85 of them corporate records, from the same signer rule).
+  - **Held-out:** the 122 held-out value changes come only from the two deterministic builder rules; no held-out label was read or written by hand. Contract and merger `signatories`, `term_length` and `renewal_terms` scores on the runbook-v2 held-out split are not comparable across the cut.
+  - **Protected truth:** all 3,301 records match the Hub `content_sha256`. `gold_override_signoff.csv` (1,292) and `header_restoration.csv` (995) are unchanged.
+  - **Queues:** `needs_human.csv` goes from 1,220 to 1,300 rows: 80 changed cells (32 `renewal_terms`, 29 `term_length`, 19 `signatories`) where the older assist CSV disagrees (builder kept).
+  - **Coverage:** 46,930 of 50,545 cells (92.9%), up from 46,815.
+  - rc.1 to rc.18 are unchanged.
+
 ### Added: staged production-scoring overlay `v9.3.1-rc.18` (corporate `instrument_kind` vocabulary, reviewed correspondence subclasses)
 
 - `mailroom_cache/v9.3.0/pre-release/v9.3.1-rc.18/` is a new cut. It is built from the sandbox's v9.3 label-repaired release at builder commit `ccdad3ef` (local-mailroom-sandbox #571), with the same assist CSV and corpus as rc.17.
